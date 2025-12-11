@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from raft_interfaces/srv/RequestVote.srv
+// generated code does not contain a copyright notice
+
+
+module raft_interfaces {
+  module srv {
+    struct RequestVote_Request {
+      uint64 term;
+
+      uint64 candidate_id;
+
+      uint64 last_log_index;
+
+      uint64 last_log_term;
+    };
+    struct RequestVote_Response {
+      uint64 term;
+
+      boolean vote_granted;
+    };
+  };
+};

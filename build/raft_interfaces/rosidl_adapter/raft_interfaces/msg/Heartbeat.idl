@@ -1,0 +1,29 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from raft_interfaces/msg/Heartbeat.msg
+// generated code does not contain a copyright notice
+
+
+module raft_interfaces {
+  module msg {
+    struct Heartbeat {
+      uint64 term;
+
+      uint64 leader_id;
+
+      @verbatim (language="comment", text=
+        " 리더가 어디까지 실행했는지")
+      @unit (value="추가")
+      uint64 leader_commit;
+
+      @verbatim (language="comment", text=
+        " 이번 로그 번호")
+      @unit (value="추가")
+      uint64 log_index;
+
+      @verbatim (language="comment", text=
+        " 실제 데이터 (명령)")
+      @unit (value="추가")
+      string data;
+    };
+  };
+};

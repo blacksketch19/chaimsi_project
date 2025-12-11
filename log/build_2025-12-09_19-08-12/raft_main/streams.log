@@ -1,0 +1,25 @@
+[0.439s] Invoking command in '/home/lim/raft_ws/build/raft_main': AMENT_PREFIX_PATH=/home/lim/raft_ws/install/raft_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lim/raft_ws/install/raft_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/lim/raft_ws/install/raft_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lim/raft_ws/build/raft_main/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lim/raft_ws/install/raft_main/lib/python3.8/site-packages:/home/lim/raft_ws/install/raft_interfaces/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lim/raft_ws/build/raft_main/build --no-deps symlink_data
+[0.559s] running develop
+[0.612s] running egg_info
+[0.612s] creating raft_main.egg-info
+[0.613s] writing raft_main.egg-info/PKG-INFO
+[0.613s] writing dependency_links to raft_main.egg-info/dependency_links.txt
+[0.613s] writing entry points to raft_main.egg-info/entry_points.txt
+[0.613s] writing requirements to raft_main.egg-info/requires.txt
+[0.613s] writing top-level names to raft_main.egg-info/top_level.txt
+[0.617s] writing manifest file 'raft_main.egg-info/SOURCES.txt'
+[0.632s] reading manifest file 'raft_main.egg-info/SOURCES.txt'
+[0.633s] writing manifest file 'raft_main.egg-info/SOURCES.txt'
+[0.649s] running build_ext
+[0.650s] Creating /home/lim/raft_ws/install/raft_main/lib/python3.8/site-packages/site.py
+[0.651s] Creating /home/lim/raft_ws/install/raft_main/lib/python3.8/site-packages/raft-main.egg-link (link to .)
+[0.652s] Installing raft_node script to /home/lim/raft_ws/install/raft_main/lib/raft_main
+[0.652s] 
+[0.652s] Installed /home/lim/raft_ws/build/raft_main
+[0.652s] running symlink_data
+[0.652s] creating /home/lim/raft_ws/install/raft_main/share/ament_index
+[0.652s] creating /home/lim/raft_ws/install/raft_main/share/ament_index/resource_index
+[0.652s] creating /home/lim/raft_ws/install/raft_main/share/ament_index/resource_index/packages
+[0.652s] symbolically linking /home/lim/raft_ws/build/raft_main/resource/raft_main -> /home/lim/raft_ws/install/raft_main/share/ament_index/resource_index/packages
+[0.652s] symbolically linking /home/lim/raft_ws/build/raft_main/package.xml -> /home/lim/raft_ws/install/raft_main/share/raft_main
+[0.666s] Invoked command in '/home/lim/raft_ws/build/raft_main' returned '0': AMENT_PREFIX_PATH=/home/lim/raft_ws/install/raft_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lim/raft_ws/install/raft_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/lim/raft_ws/install/raft_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lim/raft_ws/build/raft_main/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lim/raft_ws/install/raft_main/lib/python3.8/site-packages:/home/lim/raft_ws/install/raft_interfaces/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lim/raft_ws/build/raft_main/build --no-deps symlink_data

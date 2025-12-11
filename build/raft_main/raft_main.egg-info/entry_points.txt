@@ -1,0 +1,3 @@
+[console_scripts]
+raft_node = raft_main.raft_node:main
+

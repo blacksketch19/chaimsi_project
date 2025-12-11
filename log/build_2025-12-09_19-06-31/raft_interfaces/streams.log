@@ -1,0 +1,36 @@
+[0.012s] Invoking command in '/home/lim/raft_ws/build/raft_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lim/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/lim/ros2_ws/install/examples_rclpy_minimal_service:/home/lim/ros2_ws/install/examples_rclpy_minimal_publisher:/home/lim/ros2_ws/install/examples_rclpy_minimal_client:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_server:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_client:/home/lim/ros2_ws/install/examples_rclpy_executors:/opt/ros/foxy /usr/bin/cmake /home/lim/raft_ws/src/raft_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lim/raft_ws/install/raft_interfaces
+[0.193s] -- The C compiler identification is GNU 9.4.0
+[0.351s] -- The CXX compiler identification is GNU 9.4.0
+[0.428s] -- Check for working C compiler: /usr/bin/cc
+[0.554s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.560s] -- Detecting C compiler ABI info
+[0.653s] -- Detecting C compiler ABI info - done
+[0.663s] -- Detecting C compile features
+[0.664s] -- Detecting C compile features - done
+[0.666s] -- Check for working CXX compiler: /usr/bin/c++
+[0.772s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.773s] -- Detecting CXX compiler ABI info
+[0.861s] -- Detecting CXX compiler ABI info - done
+[0.866s] -- Detecting CXX compile features
+[0.867s] -- Detecting CXX compile features - done
+[0.871s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.894s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.894s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.996s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.034s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[1.042s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.051s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[1.882s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[2.770s] -- Found FastRTPS: /opt/ros/foxy/include  
+[5.434s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.455s] CMake Error at /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:93 (message):
+[5.455s]   rosidl_generate_interfaces() the passed file 'msg/Heartbeat.msg' doesn't
+[5.455s]   exist relative to the CMAKE_CURRENT_SOURCE_DIR
+[5.455s]   '/home/lim/raft_ws/src/raft_interfaces'
+[5.455s] Call Stack (most recent call first):
+[5.455s]   CMakeLists.txt:22 (rosidl_generate_interfaces)
+[5.455s] 
+[5.455s] 
+[5.456s] -- Configuring incomplete, errors occurred!
+[5.456s] See also "/home/lim/raft_ws/build/raft_interfaces/CMakeFiles/CMakeOutput.log".
+[5.459s] Invoked command in '/home/lim/raft_ws/build/raft_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lim/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/lim/ros2_ws/install/examples_rclpy_minimal_service:/home/lim/ros2_ws/install/examples_rclpy_minimal_publisher:/home/lim/ros2_ws/install/examples_rclpy_minimal_client:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_server:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_client:/home/lim/ros2_ws/install/examples_rclpy_executors:/opt/ros/foxy /usr/bin/cmake /home/lim/raft_ws/src/raft_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lim/raft_ws/install/raft_interfaces

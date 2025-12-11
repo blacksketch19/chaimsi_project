@@ -1,0 +1,9 @@
+source;share/raft_main/hook/pythonpath.ps1
+source;share/raft_main/hook/pythonpath.dsv
+source;share/raft_main/hook/pythonpath.sh
+source;share/raft_main/hook/ament_prefix_path.ps1
+source;share/raft_main/hook/ament_prefix_path.dsv
+source;share/raft_main/hook/ament_prefix_path.sh
+source;../../build/raft_main/share/raft_main/hook/pythonpath_develop.ps1
+source;../../build/raft_main/share/raft_main/hook/pythonpath_develop.dsv
+source;../../build/raft_main/share/raft_main/hook/pythonpath_develop.sh

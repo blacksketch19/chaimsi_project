@@ -1,0 +1,18 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/raft_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/raft_interfaces/msg/detail/heartbeat__type_support.cpp.o"
+  "CMakeFiles/raft_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/raft_interfaces/msg/detail/log_ack__type_support.cpp.o"
+  "CMakeFiles/raft_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/raft_interfaces/srv/detail/request_vote__type_support.cpp.o"
+  "libraft_interfaces__rosidl_typesupport_introspection_cpp.pdb"
+  "libraft_interfaces__rosidl_typesupport_introspection_cpp.so"
+  "rosidl_typesupport_introspection_cpp/raft_interfaces/msg/detail/heartbeat__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/raft_interfaces/msg/detail/heartbeat__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/raft_interfaces/msg/detail/log_ack__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/raft_interfaces/msg/detail/log_ack__type_support.cpp"
+  "rosidl_typesupport_introspection_cpp/raft_interfaces/srv/detail/request_vote__rosidl_typesupport_introspection_cpp.hpp"
+  "rosidl_typesupport_introspection_cpp/raft_interfaces/srv/detail/request_vote__type_support.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/raft_interfaces__rosidl_typesupport_introspection_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

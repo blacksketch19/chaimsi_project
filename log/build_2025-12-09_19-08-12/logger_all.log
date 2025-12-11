@@ -1,0 +1,216 @@
+[0.167s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.167s] DEBUG:colcon:Parsed command line arguments: Namespace(allow_overriding=[], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e7392b7d7c0>>, merge_install=False, metas=['./colcon.meta'], mixin=None, mixin_files=None, mixin_verb=('build',), packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=None, packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=8, paths=None, symlink_install=True, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e7392b7d7c0>, verb_name='build', verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7e7392ad3e20>)
+[0.233s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.233s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.233s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.233s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.233s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.233s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.233s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/lim/raft_ws'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_interfaces) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_interfaces) by extension 'ignore_ament_install'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_interfaces) by extensions ['colcon_pkg']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_interfaces) by extension 'colcon_pkg'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_interfaces) by extensions ['colcon_meta']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_interfaces) by extension 'colcon_meta'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_interfaces) by extensions ['ros']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_interfaces) by extension 'ros'
+[0.242s] DEBUG:colcon.colcon_core.package_identification:Package 'src/raft_interfaces' with type 'ros.ament_cmake' and name 'raft_interfaces'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_main) by extensions ['ignore', 'ignore_ament_install']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_main) by extension 'ignore'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_main) by extension 'ignore_ament_install'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_main) by extensions ['colcon_pkg']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_main) by extension 'colcon_pkg'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_main) by extensions ['colcon_meta']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_main) by extension 'colcon_meta'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_main) by extensions ['ros']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/raft_main) by extension 'ros'
+[0.243s] DEBUG:colcon.colcon_core.package_identification:Package 'src/raft_main' with type 'ros.ament_python' and name 'raft_main'
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.253s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.254s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 26 installed packages in /home/lim/ros2_ws/install
+[0.254s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/lim/ros2_ws/src/install
+[0.255s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 256 installed packages in /opt/ros/foxy
+[0.261s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.285s] DEBUG:colcon.colcon_core.verb:Building package 'raft_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lim/raft_ws/build/raft_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lim/raft_ws/install/raft_interfaces', 'merge_install': False, 'path': '/home/lim/raft_ws/src/raft_interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_main' build argument 'cmake_args' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_main' build argument 'cmake_target' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_main' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_main' build argument 'cmake_clean_cache' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_main' build argument 'cmake_clean_first' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_main' build argument 'cmake_force_configure' from command line to 'False'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_main' build argument 'ament_cmake_args' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_main' build argument 'catkin_cmake_args' from command line to 'None'
+[0.285s] Level 5:colcon.colcon_core.verb:set package 'raft_main' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.285s] DEBUG:colcon.colcon_core.verb:Building package 'raft_main' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lim/raft_ws/build/raft_main', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lim/raft_ws/install/raft_main', 'merge_install': False, 'path': '/home/lim/raft_ws/src/raft_main', 'symlink_install': True, 'test_result_base': None}
+[0.285s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.286s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.286s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lim/raft_ws/src/raft_interfaces' with build type 'ament_cmake'
+[0.286s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lim/raft_ws/src/raft_interfaces'
+[0.287s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.287s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.288s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.297s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lim/raft_ws/build/raft_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lim/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/lim/ros2_ws/install/examples_rclpy_minimal_service:/home/lim/ros2_ws/install/examples_rclpy_minimal_publisher:/home/lim/ros2_ws/install/examples_rclpy_minimal_client:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_server:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_client:/home/lim/ros2_ws/install/examples_rclpy_executors:/opt/ros/foxy /usr/bin/cmake /home/lim/raft_ws/src/raft_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lim/raft_ws/install/raft_interfaces
+[11.293s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lim/raft_ws/build/raft_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lim/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/lim/ros2_ws/install/examples_rclpy_minimal_service:/home/lim/ros2_ws/install/examples_rclpy_minimal_publisher:/home/lim/ros2_ws/install/examples_rclpy_minimal_client:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_server:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_client:/home/lim/ros2_ws/install/examples_rclpy_executors:/opt/ros/foxy /usr/bin/cmake /home/lim/raft_ws/src/raft_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lim/raft_ws/install/raft_interfaces
+[11.293s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lim/raft_ws/build/raft_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lim/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/lim/ros2_ws/install/examples_rclpy_minimal_service:/home/lim/ros2_ws/install/examples_rclpy_minimal_publisher:/home/lim/ros2_ws/install/examples_rclpy_minimal_client:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_server:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_client:/home/lim/ros2_ws/install/examples_rclpy_executors:/opt/ros/foxy /usr/bin/cmake --build /home/lim/raft_ws/build/raft_interfaces -- -j8 -l8
+[13.204s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lim/raft_ws/build/raft_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lim/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/lim/ros2_ws/install/examples_rclpy_minimal_service:/home/lim/ros2_ws/install/examples_rclpy_minimal_publisher:/home/lim/ros2_ws/install/examples_rclpy_minimal_client:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_server:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_client:/home/lim/ros2_ws/install/examples_rclpy_executors:/opt/ros/foxy /usr/bin/cmake --build /home/lim/raft_ws/build/raft_interfaces -- -j8 -l8
+[13.213s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lim/raft_ws/build/raft_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lim/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/lim/ros2_ws/install/examples_rclpy_minimal_service:/home/lim/ros2_ws/install/examples_rclpy_minimal_publisher:/home/lim/ros2_ws/install/examples_rclpy_minimal_client:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_server:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_client:/home/lim/ros2_ws/install/examples_rclpy_executors:/opt/ros/foxy /usr/bin/cmake --install /home/lim/raft_ws/build/raft_interfaces
+[13.731s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(raft_interfaces)
+[13.731s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lim/raft_ws/build/raft_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lim/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/lim/ros2_ws/install/examples_rclpy_minimal_service:/home/lim/ros2_ws/install/examples_rclpy_minimal_publisher:/home/lim/ros2_ws/install/examples_rclpy_minimal_client:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_server:/home/lim/ros2_ws/install/examples_rclpy_minimal_action_client:/home/lim/ros2_ws/install/examples_rclpy_executors:/opt/ros/foxy /usr/bin/cmake --install /home/lim/raft_ws/build/raft_interfaces
+[13.733s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces' for CMake module files
+[13.733s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces' for CMake config files
+[13.734s] Level 1:colcon.colcon_core.shell:create_environment_hook('raft_interfaces', 'cmake_prefix_path')
+[13.734s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/cmake_prefix_path.ps1'
+[13.735s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/cmake_prefix_path.dsv'
+[13.735s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/cmake_prefix_path.sh'
+[13.736s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces/lib'
+[13.736s] Level 1:colcon.colcon_core.shell:create_environment_hook('raft_interfaces', 'ld_library_path_lib')
+[13.736s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/ld_library_path_lib.ps1'
+[13.736s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/ld_library_path_lib.dsv'
+[13.736s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/ld_library_path_lib.sh'
+[13.737s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces/bin'
+[13.737s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces/lib/pkgconfig/raft_interfaces.pc'
+[13.737s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces/lib/python3.8/site-packages'
+[13.737s] Level 1:colcon.colcon_core.shell:create_environment_hook('raft_interfaces', 'pythonpath')
+[13.737s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/pythonpath.ps1'
+[13.737s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/pythonpath.dsv'
+[13.737s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/pythonpath.sh'
+[13.737s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces/bin'
+[13.738s] INFO:colcon.colcon_core.shell:Creating package script '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/package.ps1'
+[13.738s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/package.dsv'
+[13.738s] INFO:colcon.colcon_core.shell:Creating package script '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/package.sh'
+[13.739s] INFO:colcon.colcon_core.shell:Creating package script '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/package.bash'
+[13.739s] INFO:colcon.colcon_core.shell:Creating package script '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/package.zsh'
+[13.740s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lim/raft_ws/install/raft_interfaces/share/colcon-core/packages/raft_interfaces)
+[13.740s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(raft_interfaces)
+[13.740s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces' for CMake module files
+[13.740s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces' for CMake config files
+[13.741s] Level 1:colcon.colcon_core.shell:create_environment_hook('raft_interfaces', 'cmake_prefix_path')
+[13.741s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/cmake_prefix_path.ps1'
+[13.741s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/cmake_prefix_path.dsv'
+[13.741s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/cmake_prefix_path.sh'
+[13.742s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces/lib'
+[13.742s] Level 1:colcon.colcon_core.shell:create_environment_hook('raft_interfaces', 'ld_library_path_lib')
+[13.742s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/ld_library_path_lib.ps1'
+[13.742s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/ld_library_path_lib.dsv'
+[13.742s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/ld_library_path_lib.sh'
+[13.743s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces/bin'
+[13.743s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces/lib/pkgconfig/raft_interfaces.pc'
+[13.743s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces/lib/python3.8/site-packages'
+[13.743s] Level 1:colcon.colcon_core.shell:create_environment_hook('raft_interfaces', 'pythonpath')
+[13.743s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/pythonpath.ps1'
+[13.743s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/pythonpath.dsv'
+[13.743s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/hook/pythonpath.sh'
+[13.744s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_interfaces/bin'
+[13.744s] INFO:colcon.colcon_core.shell:Creating package script '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/package.ps1'
+[13.744s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/package.dsv'
+[13.744s] INFO:colcon.colcon_core.shell:Creating package script '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/package.sh'
+[13.745s] INFO:colcon.colcon_core.shell:Creating package script '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/package.bash'
+[13.745s] INFO:colcon.colcon_core.shell:Creating package script '/home/lim/raft_ws/install/raft_interfaces/share/raft_interfaces/package.zsh'
+[13.745s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lim/raft_ws/install/raft_interfaces/share/colcon-core/packages/raft_interfaces)
+[13.746s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lim/raft_ws/src/raft_main' with build type 'ament_python'
+[13.746s] Level 1:colcon.colcon_core.shell:create_environment_hook('raft_main', 'ament_prefix_path')
+[13.746s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_main/share/raft_main/hook/ament_prefix_path.ps1'
+[13.747s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lim/raft_ws/install/raft_main/share/raft_main/hook/ament_prefix_path.dsv'
+[13.748s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_main/share/raft_main/hook/ament_prefix_path.sh'
+[13.748s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[13.748s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[13.901s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lim/raft_ws/src/raft_main'
+[13.902s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[13.902s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.186s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lim/raft_ws/build/raft_main': AMENT_PREFIX_PATH=/home/lim/raft_ws/install/raft_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lim/raft_ws/install/raft_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/lim/raft_ws/install/raft_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lim/raft_ws/build/raft_main/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lim/raft_ws/install/raft_main/lib/python3.8/site-packages:/home/lim/raft_ws/install/raft_interfaces/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lim/raft_ws/build/raft_main/build --no-deps symlink_data
+[14.412s] Level 1:colcon.colcon_core.shell:create_environment_hook('raft_main', 'pythonpath_develop')
+[14.412s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/build/raft_main/share/raft_main/hook/pythonpath_develop.ps1'
+[14.412s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lim/raft_ws/build/raft_main' returned '0': AMENT_PREFIX_PATH=/home/lim/raft_ws/install/raft_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/lim/raft_ws/install/raft_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/lim/raft_ws/install/raft_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/lim/raft_ws/build/raft_main/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lim/raft_ws/install/raft_main/lib/python3.8/site-packages:/home/lim/raft_ws/install/raft_interfaces/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lim/raft_ws/build/raft_main/build --no-deps symlink_data
+[14.413s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lim/raft_ws/build/raft_main/share/raft_main/hook/pythonpath_develop.dsv'
+[14.413s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/build/raft_main/share/raft_main/hook/pythonpath_develop.sh'
+[14.414s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_main' for CMake module files
+[14.414s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_main' for CMake config files
+[14.414s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_main/lib'
+[14.414s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_main/bin'
+[14.414s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_main/lib/pkgconfig/raft_main.pc'
+[14.414s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_main/lib/python3.8/site-packages'
+[14.414s] Level 1:colcon.colcon_core.shell:create_environment_hook('raft_main', 'pythonpath')
+[14.414s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_main/share/raft_main/hook/pythonpath.ps1'
+[14.415s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lim/raft_ws/install/raft_main/share/raft_main/hook/pythonpath.dsv'
+[14.415s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lim/raft_ws/install/raft_main/share/raft_main/hook/pythonpath.sh'
+[14.415s] Level 1:colcon.colcon_core.environment:checking '/home/lim/raft_ws/install/raft_main/bin'
+[14.415s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(raft_main)
+[14.415s] INFO:colcon.colcon_core.shell:Creating package script '/home/lim/raft_ws/install/raft_main/share/raft_main/package.ps1'
+[14.416s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lim/raft_ws/install/raft_main/share/raft_main/package.dsv'
+[14.416s] INFO:colcon.colcon_core.shell:Creating package script '/home/lim/raft_ws/install/raft_main/share/raft_main/package.sh'
+[14.416s] INFO:colcon.colcon_core.shell:Creating package script '/home/lim/raft_ws/install/raft_main/share/raft_main/package.bash'
+[14.416s] INFO:colcon.colcon_core.shell:Creating package script '/home/lim/raft_ws/install/raft_main/share/raft_main/package.zsh'
+[14.416s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lim/raft_ws/install/raft_main/share/colcon-core/packages/raft_main)
+[14.417s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[14.417s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[14.417s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[14.417s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[14.433s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[14.433s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[14.433s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[14.433s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[14.434s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[14.434s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[14.434s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lim/raft_ws/install/local_setup.ps1'
+[14.435s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lim/raft_ws/install/_local_setup_util_ps1.py'
+[14.436s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lim/raft_ws/install/setup.ps1'
+[14.437s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lim/raft_ws/install/local_setup.sh'
+[14.437s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lim/raft_ws/install/_local_setup_util_sh.py'
+[14.437s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lim/raft_ws/install/setup.sh'
+[14.438s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lim/raft_ws/install/local_setup.bash'
+[14.438s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lim/raft_ws/install/setup.bash'
+[14.439s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lim/raft_ws/install/local_setup.zsh'
+[14.439s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lim/raft_ws/install/setup.zsh'

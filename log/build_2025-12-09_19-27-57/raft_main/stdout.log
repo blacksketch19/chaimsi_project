@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing raft_main.egg-info/PKG-INFO
+writing dependency_links to raft_main.egg-info/dependency_links.txt
+writing entry points to raft_main.egg-info/entry_points.txt
+writing requirements to raft_main.egg-info/requires.txt
+writing top-level names to raft_main.egg-info/top_level.txt
+reading manifest file 'raft_main.egg-info/SOURCES.txt'
+writing manifest file 'raft_main.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/lim/raft_ws/install/raft_main/lib/python3.8/site-packages/raft-main.egg-link (link to .)
+Installing raft_node script to /home/lim/raft_ws/install/raft_main/lib/raft_main
+
+Installed /home/lim/raft_ws/build/raft_main
+running symlink_data

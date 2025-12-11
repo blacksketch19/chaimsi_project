@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/lim/raft_ws/build/raft_interfaces/rosidl_generator_py/raft_interfaces/libraft_interfaces__python.so" "TARGETS" "raft_interfaces__python" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")

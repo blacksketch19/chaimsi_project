@@ -1,0 +1,8 @@
+{
+  "package_name": "raft_interfaces",
+  "non_idl_tuples": [
+    "/home/lim/raft_ws/src/raft_interfaces:msg/Heartbeat.msg",
+    "/home/lim/raft_ws/src/raft_interfaces:msg/LogAck.msg",
+    "/home/lim/raft_ws/src/raft_interfaces:srv/RequestVote.srv"
+  ]
+}

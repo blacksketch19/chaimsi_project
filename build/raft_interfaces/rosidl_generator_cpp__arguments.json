@@ -1,0 +1,34 @@
+{
+  "package_name": "raft_interfaces",
+  "output_dir": "/home/lim/raft_ws/build/raft_interfaces/rosidl_generator_cpp/raft_interfaces",
+  "template_dir": "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource",
+  "idl_tuples": [
+    "/home/lim/raft_ws/build/raft_interfaces/rosidl_adapter/raft_interfaces:msg/Heartbeat.idl",
+    "/home/lim/raft_ws/build/raft_interfaces/rosidl_adapter/raft_interfaces:msg/LogAck.idl",
+    "/home/lim/raft_ws/build/raft_interfaces/rosidl_adapter/raft_interfaces:srv/RequestVote.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../../../lib/rosidl_generator_cpp/rosidl_generator_cpp",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../../../lib/python3.8/site-packages/rosidl_generator_cpp/__init__.py",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/action__builder.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/action__struct.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/action__traits.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/action__type_support.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/idl.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/idl__builder.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/idl__struct.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/idl__traits.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/idl__type_support.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/msg__builder.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/msg__struct.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/msg__traits.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/msg__type_support.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/srv__builder.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/srv__struct.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/srv__traits.hpp.em",
+    "/opt/ros/foxy/share/rosidl_generator_cpp/cmake/../resource/srv__type_support.hpp.em",
+    "/home/lim/raft_ws/build/raft_interfaces/rosidl_adapter/raft_interfaces/msg/Heartbeat.idl",
+    "/home/lim/raft_ws/build/raft_interfaces/rosidl_adapter/raft_interfaces/msg/LogAck.idl",
+    "/home/lim/raft_ws/build/raft_interfaces/rosidl_adapter/raft_interfaces/srv/RequestVote.idl"
+  ]
+}

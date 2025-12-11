@@ -1,0 +1,4 @@
+source;share/raft_interfaces/environment/ament_prefix_path.sh
+source;share/raft_interfaces/environment/library_path.sh
+source;share/raft_interfaces/environment/path.sh
+source;share/raft_interfaces/environment/pythonpath.sh

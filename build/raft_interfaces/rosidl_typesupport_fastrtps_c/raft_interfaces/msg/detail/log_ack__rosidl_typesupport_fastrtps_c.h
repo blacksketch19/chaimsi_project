@@ -1,0 +1,36 @@
+// generated from rosidl_typesupport_fastrtps_c/resource/idl__rosidl_typesupport_fastrtps_c.h.em
+// with input from raft_interfaces:msg/LogAck.idl
+// generated code does not contain a copyright notice
+#ifndef RAFT_INTERFACES__MSG__DETAIL__LOG_ACK__ROSIDL_TYPESUPPORT_FASTRTPS_C_H_
+#define RAFT_INTERFACES__MSG__DETAIL__LOG_ACK__ROSIDL_TYPESUPPORT_FASTRTPS_C_H_
+
+
+#include <stddef.h>
+#include "rosidl_runtime_c/message_type_support_struct.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "raft_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h"
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_raft_interfaces
+size_t get_serialized_size_raft_interfaces__msg__LogAck(
+  const void * untyped_ros_message,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_raft_interfaces
+size_t max_serialized_size_raft_interfaces__msg__LogAck(
+  bool & full_bounded,
+  size_t current_alignment);
+
+ROSIDL_TYPESUPPORT_FASTRTPS_C_PUBLIC_raft_interfaces
+const rosidl_message_type_support_t *
+ROSIDL_TYPESUPPORT_INTERFACE__MESSAGE_SYMBOL_NAME(rosidl_typesupport_fastrtps_c, raft_interfaces, msg, LogAck)();
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif  // RAFT_INTERFACES__MSG__DETAIL__LOG_ACK__ROSIDL_TYPESUPPORT_FASTRTPS_C_H_
